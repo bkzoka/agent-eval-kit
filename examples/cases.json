@@ -1,0 +1,1 @@
+[{"expected":"Brasília","id":"capital","match":"contains","question":"What is the capital of Brazil?"},{"expected":"4","id":"math","match":"exact","question":"What is 2 + 2?"},{"expected":"olá","id":"translation","match":"contains","question":"Translate 'hello' to Portuguese."},{"expected":"0","id":"unknown","match":"contains","question":"What is the population of Mars?"}]
